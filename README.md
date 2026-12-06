@@ -19,5 +19,4 @@ Install dependencies with `pip install -r requirements.txt`, launch `jupyter not
 ## Limitations
 Self-reported, single-university survey; results should not be generalized or used for individual decisions.
 
-## Contributors
-Team 2 — ISE-291, KFUPM.
+
