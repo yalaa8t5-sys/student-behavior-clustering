@@ -1,53 +1,23 @@
 # Student Behavior Profiles
 
-## Project Overview
-
-This project explores university students' academic habits and student-life factors using unsupervised machine learning. The objective is to identify similar student profiles through clustering and provide insights that may support academic advising and student-support services.
+An ISE-291 team project exploring academic habits and student-life factors using unsupervised learning.
 
 ## Dataset
+351 survey responses, 53 original columns, 10 selected features; 344 observations after cleaning. The public extract excludes sensitive mental-health questions and open-text responses.
 
-- Source: Mendeley Data
-- Original observations: 351 students
-- Original variables: 53
-- Selected features: 10
-- Data types: Numerical and categorical
+Source: A. T. Rahman and M. A. I. Aziz, *Dataset for Analyzing University Students’ Behaviour*, Mendeley Data, v1 (2024), [DOI: 10.17632/5ny7cth7vw.1](https://doi.org/10.17632/5ny7cth7vw.1). Dataset attribution: CC BY 4.0, as documented in the project.
 
-[Dataset Source](https://data.mendeley.com/datasets/5ny7cth7vw/1)
+## Methods
+Data cleaning, IQR screening, median imputation, ordinal encoding, scaling, EDA, PCA, K-means and complete-linkage hierarchical clustering.
 
-## Methodology
+## Results
+The submitted notebook reports K-means with two clusters, MinMaxScaler and academic satisfaction excluded: silhouette 0.372, Davies–Bouldin 1.163, cluster sizes 178 and 166. These are exploratory profiles, not causal or predictive findings.
 
-- Data quality assessment
-- Missing value handling
-- Data cleaning and preparation
-- Outlier detection using IQR
-- Exploratory Data Analysis (EDA)
-- Categorical encoding and feature scaling
-- K-means clustering
-- Hierarchical clustering
-- Model evaluation using Silhouette Score and Davies–Bouldin Index
-- PCA visualization
-
-## Key Insights
-
-- Student profiles reveal differences in academic habits and student-life characteristics.
-- Clustering provides exploratory insights rather than definitive student classifications.
-- The findings may support general academic advising and student-support planning.
-
-## Tools and Technologies
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Jupyter Notebook
+## Run locally
+Install dependencies with `pip install -r requirements.txt`, launch `jupyter notebook` from the repository root, and open `ISE291_Final.ipynb`. Run all cells.
 
 ## Limitations
+Self-reported, single-university survey; results should not be generalized or used for individual decisions.
 
-The dataset is based on self-reported survey responses from a single university. Therefore, the findings should not be generalized to all university students or interpreted as causal relationships.
-
-## Academic Context
-
-This project was developed as part of ISE 291 – Introduction to Data Science at King Fahd University of Petroleum and Minerals (KFUPM).
-
+## Contributors
+Team 2 — ISE-291, KFUPM.
